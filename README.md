@@ -16,7 +16,7 @@ nidhishnandan15@gmail.com &nbsp;·&nbsp; Chandigarh, India
 <table>
 <tr>
 <td><b>10+ yrs</b><br/><sub>Delivery and architecture</sub></td>
-<td><b>₹1.25 Cr+</b><br/><sub>Revenue driven in 120 days</sub></td>
+<td><b>$125K+</b><br/><sub>Revenue driven in 120 days</sub></td>
 <td><b>40</b><br/><sub>Largest cross-functional team</sub></td>
 <td><b>5 metros</b><br/><sub>Multi-city rollout owned</sub></td>
 </tr>
