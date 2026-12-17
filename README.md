@@ -1,11 +1,12 @@
-<img src="assets/banner.webp" alt="Nidhish Nandan — Technical Program Manager and Solutions Architect" width="100%" />
+<img src="assets/banner.webp" alt="Nidhish Nandan — Developer, Technical Project Manager and Solutions Architect" width="100%" />
 
 ### I take enterprise products from requirement to release.
 
-Technical Program Manager and Solutions Architect with over ten years
-delivering cloud-native SaaS, ERP, mobile and AI-enabled platforms across
-global markets. I own the whole SDLC — requirement analysis, BRD/FRD and SRS
-authoring, architecture, Agile delivery, QA and release — not a slice of it.
+Developer, Technical Project Manager and Solutions Architect with over ten
+years building and shipping cloud-native SaaS, ERP, mobile and AI-enabled
+platforms across global markets. I build across the stack, own the
+architecture and run the whole SDLC — requirement analysis, BRD/FRD and SRS
+authoring, Agile delivery, QA and release — not a slice of it.
 
 **[Portfolio ↗](https://nidhish-portfolio-lake.vercel.app)** &nbsp;·&nbsp;
 **[LinkedIn ↗](https://www.linkedin.com/in/nidhishnandan)** &nbsp;·&nbsp;
@@ -25,6 +26,11 @@ nidhishnandan15@gmail.com &nbsp;·&nbsp; Chandigarh, India
 ---
 
 ## What I actually do
+
+I build. Node, React and Next.js, TypeScript, Python and Laravel against
+PostgreSQL and MongoDB, on web and on mobile. This profile's own site is
+strict TypeScript on Next.js, PR-only on main, with CI and CodeQL on every
+change — the code is public if you want to read it rather than take my word.
 
 I decide the shape of a system before anyone writes code against it — the
 integration contracts, which system owns which record, what happens when a
@@ -54,7 +60,12 @@ outcomes and risks — on the
 
 ## Capabilities
 
-**Programme** — Technical program and project management · SDLC ownership ·
+**Development** — TypeScript · Node.js · React and Next.js · MERN/MEAN ·
+Python · Laravel/PHP · REST API development · PostgreSQL · MongoDB · Redis ·
+iOS (SwiftUI) and Android (Kotlin) · React Native · Git workflow · Automated
+testing · Code review
+
+**Delivery** — Technical project and program management · SDLC ownership ·
 Scrum and Kanban · Jira administration, dashboards and reporting · Release
 management · Estimation and capacity planning · Risk and dependency management
 
@@ -62,8 +73,8 @@ management · Estimation and capacity planning · Risk and dependency management
 (REST/SOAP) · Microservices · Event-driven architecture · Middleware ·
 Multi-tenancy · RBAC/ABAC · Schema-driven integration · WebRTC
 
-**Enterprise** — SAP · NetSuite · Salesforce · HubSpot · MERN/MEAN · Node.js ·
-React and Next.js · PostgreSQL · MongoDB · iOS and Android
+**Enterprise platforms** — SAP · NetSuite · Salesforce · HubSpot ·
+QuickBooks · ERP implementation
 
 **Cloud and data** — AWS · Azure · GCP · CI/CD · ETL pipelines · Power BI ·
 Tableau · Zero-downtime and phased release
