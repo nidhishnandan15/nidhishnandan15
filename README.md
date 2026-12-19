@@ -9,7 +9,7 @@ architecture and run the whole SDLC: requirement analysis, BRD/FRD and SRS
 authoring, Agile delivery, QA and release. Not a slice of it.
 
 **[Portfolio ↗](https://nidhish-portfolio-lake.vercel.app)** &nbsp;·&nbsp;
-**[LinkedIn ↗](https://www.linkedin.com/in/nidhishnandan)** &nbsp;·&nbsp;
+**[LinkedIn ↗](https://www.linkedin.com/in/nidhish-nandan-6b8412307)** &nbsp;·&nbsp;
 nidhishnandan15@gmail.com &nbsp;·&nbsp; Chandigarh, India
 
 ---
